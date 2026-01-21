@@ -1,0 +1,17 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Environments
+.env
+.venv/
+venv/
+
+# Tooling
+*.log
+logs/
+
+# Data artifacts
+data/raw/
+data/processed/
